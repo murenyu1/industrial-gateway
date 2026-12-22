@@ -1,0 +1,11 @@
+/build/
+/CMakeUserPresets.json
+/.ai-loop/
+/docs/证据/
+/简历与网申/
+/参考源码/
+/上游源码归档/
+*.db
+*.db-shm
+*.db-wal
+__pycache__/

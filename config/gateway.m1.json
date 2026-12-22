@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "gateway_id": "gateway-demo",
+  "mqtt": { "host": "127.0.0.1", "port": 18883 },
+  "queue_capacity": 1024,
+  "devices": [
+    {
+      "id": "device-a", "host": "127.0.0.1", "port": 15020, "slave": 1, "period_ms": 200,
+      "points": [
+        { "id": "u16", "address": 0, "type": "uint16", "order": "AB", "scale": 1 },
+        { "id": "i16", "address": 1, "type": "int16", "order": "AB", "scale": 1 },
+        { "id": "u32", "address": 2, "type": "uint32", "order": "ABCD", "scale": 1 },
+        { "id": "i32", "address": 4, "type": "int32", "order": "ABCD", "scale": 1 },
+        { "id": "float", "address": 6, "type": "float32", "order": "ABCD", "scale": 0.1 },
+        { "id": "swap16", "address": 8, "type": "uint16", "order": "BA", "scale": 1 },
+        { "id": "swap32", "address": 9, "type": "uint32", "order": "CDAB", "scale": 1 }
+      ]
+    },
+    {
+      "id": "device-b", "host": "127.0.0.1", "port": 15021, "slave": 1, "period_ms": 500,
+      "points": [
+        { "id": "u16", "address": 0, "type": "uint16", "order": "AB", "scale": 1 },
+        { "id": "i16", "address": 1, "type": "int16", "order": "AB", "scale": 1 },
+        { "id": "u32", "address": 2, "type": "uint32", "order": "ABCD", "scale": 1 },
+        { "id": "i32", "address": 4, "type": "int32", "order": "ABCD", "scale": 1 },
+        { "id": "float", "address": 6, "type": "float32", "order": "ABCD", "scale": 0.1 },
+        { "id": "swap16", "address": 8, "type": "uint16", "order": "BA", "scale": 1 },
+        { "id": "swap32", "address": 9, "type": "uint32", "order": "CDAB", "scale": 1 }
+      ]
+    }
+  ]
+}

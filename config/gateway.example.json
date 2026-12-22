@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "gateway_id": "gateway-demo",
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 18883
+  }
+}
